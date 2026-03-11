@@ -25,14 +25,14 @@ const encrypt = (message, displ) => {
             case(message[i].toUpperCase()):{
                 alphabet = alphabet.toUpperCase()
                 allDispl = alphabet.indexOf(message[i])+displ
-                allDispl = lap(allDispl, alphabet)
+                allDispl = allDispl >= alphabet.length ? allDispl %= alphabet.length : allDispl
                 ins += alphabet[allDispl]
                 break
             }
             case(message[i].toLowerCase()):{
                 alphabet = alphabet.toLowerCase()
                 allDispl = alphabet.indexOf(message[i])+displ
-                allDispl = lap(allDispl, alphabet)
+                allDispl = allDispl >= alphabet.length ? allDispl %= alphabet.length : allDispl
                 ins += alphabet[allDispl]
                 break
             }
@@ -42,15 +42,4 @@ const encrypt = (message, displ) => {
         }
     }
     return ins
-}
-
-// Se renueva la busqueda de las posiciones que exceden el limite
-const lap = (positions, sizeAlp) =>{
-    let pos = positions
-    if(pos >= sizeAlp.length){
-        pos -= sizeAlp.length
-        console.log(sizeAlp.length)
-        console.log(pos)
-    }
-    return pos
 }
