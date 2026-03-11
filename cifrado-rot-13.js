@@ -1,12 +1,12 @@
-// Solicita parametros
+// Solicita parámetros
 const soliReq = () => {
-console.log("Programa de cifrado de Cesar - ROT13 para incriptar información")
-let text = prompt("Introduzca el mensaje a incriptar")
+console.log("Programa de cifrado de Cesar - ROT13 para encriptar información")
+let text = prompt("Introduzca el mensaje a encriptar")
 let space = prompt("Inserte el desplazamiento requerido")
-console.log('Espere un momento hasta que incriptemos el mensaje')
+console.log('Espere un momento hasta que encriptemos el mensaje')
 // Conversión de type of text to number
 space = +space
-// Variable que contendra el texto incriptado
+// Variable que contendra el texto encriptado
 let inscryption = encrypt(text, space)
 return inscryption
 }
